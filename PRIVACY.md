@@ -35,4 +35,4 @@ NutriScan does not use third-party advertising tracking.
 
 ## Contact
 
-email@fabian-lucas.de
+nutriup@fabian-lucas.de
