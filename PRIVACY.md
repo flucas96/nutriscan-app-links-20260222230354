@@ -35,4 +35,4 @@ NutriScan does not use third-party advertising tracking.
 
 ## Contact
 
-fabian.lucas@eraneos.com
+email@fabian-lucas.de
