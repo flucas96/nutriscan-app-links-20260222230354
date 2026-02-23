@@ -1,4 +1,4 @@
-# NutriScan App Store Links
+# NutriUp App Store Links
 
 This repository hosts public pages used in App Store Connect metadata.
 
