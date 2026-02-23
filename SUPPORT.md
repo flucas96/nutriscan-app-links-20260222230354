@@ -1,8 +1,8 @@
-# NutriScan Support
+# NutriUp Support
 
 If you need help with NutriScan, contact:
 
-- Email: fabian.lucas@eraneos.com
+- Email: nutriup@fabian-lucas.de
 
 Please include:
 
