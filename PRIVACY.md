@@ -1,4 +1,4 @@
-# NutriScan Privacy Policy
+# NutriUp Privacy Policy
 
 Last updated: February 22, 2026
 
