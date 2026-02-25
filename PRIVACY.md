@@ -1,8 +1,8 @@
 # NutriUp Privacy Policy
 
-Last updated: February 22, 2026
+Last updated: February 25, 2026
 
-NutriScan is an iOS app for meal nutrition analysis and tracking.
+NutriUp is an iOS app for meal nutrition analysis and tracking.
 
 ## Data processed
 
@@ -17,15 +17,21 @@ Data is processed to provide app functionality:
 - Analyze meals and estimate nutritional values
 - Display and store nutrition history
 - Support core tracking features
-
+  
 ## Third-party processing
 
-NutriScan uses Google Gemini APIs for meal image and meal text analysis.
-Submitted analysis data may be processed by Google for this purpose.
+NutriUp sends meal photos and text descriptions to the **Google Gemini API**, operated by
+Google LLC, for nutritional analysis. This data is transmitted solely to provide the app's
+core analysis features and is not permanently stored by Google — it is processed
+transiently and discarded after the response is returned.
+
+Users are asked for explicit consent before any data is shared with Google Gemini. The API
+key used to access Google Gemini is stored exclusively in the device's Keychain and is
+never transmitted to any other party.
 
 ## Tracking
 
-NutriScan does not use third-party advertising tracking.
+NutriUp does not use third-party advertising tracking.
 
 ## Retention and deletion
 
